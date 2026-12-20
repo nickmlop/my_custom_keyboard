@@ -106,7 +106,7 @@
 				)
 			)
 			(pin power_in line
-				(at -20.32 3.81 0)
+				(at -20.32 2.54 0)
 				(length 5.08)
 				(name "GND"
 					(effects
@@ -124,7 +124,7 @@
 				)
 			)
 			(pin power_in line
-				(at 20.32 11.43 180)
+				(at 20.32 10.16 180)
 				(length 5.08)
 				(name "VBUS"
 					(effects
@@ -142,7 +142,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 11.43 0)
+				(at -20.32 10.16 0)
 				(length 5.08)
 				(name "CC1"
 					(effects
@@ -178,7 +178,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -1.27 180)
+				(at 20.32 0 180)
 				(length 5.08)
 				(name "DN1"
 					(effects
@@ -196,7 +196,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -8.89 180)
+				(at 20.32 -7.62 180)
 				(length 5.08)
 				(name "SBU1"
 					(effects
@@ -214,7 +214,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 8.89 0)
+				(at -20.32 7.62 0)
 				(length 5.08)
 				(name "CC2"
 					(effects
@@ -250,7 +250,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -3.81 180)
+				(at 20.32 -2.54 180)
 				(length 5.08)
 				(name "DN2"
 					(effects
@@ -268,7 +268,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -11.43 180)
+				(at 20.32 -10.16 180)
 				(length 5.08)
 				(name "SBU2"
 					(effects
@@ -286,7 +286,7 @@
 				)
 			)
 			(pin power_in line
-				(at -20.32 -3.81 0)
+				(at -20.32 -2.54 0)
 				(length 5.08)
 				(name "SHELL_GND"
 					(effects
@@ -306,7 +306,7 @@
 		)
 		(symbol "USB4105-GF-A-060_1_0"
 			(pin power_in line
-				(at -20.32 1.27 0)
+				(at -20.32 0 0)
 				(length 5.08)
 				(name "GND"
 					(effects
@@ -324,7 +324,7 @@
 				)
 			)
 			(pin power_in line
-				(at 20.32 8.89 180)
+				(at 20.32 7.62 180)
 				(length 5.08)
 				(name "VBUS"
 					(effects
@@ -342,7 +342,7 @@
 				)
 			)
 			(pin power_in line
-				(at -20.32 -6.35 0)
+				(at -20.32 -5.08 0)
 				(length 5.08)
 				(name "SHELL_GND"
 					(effects
@@ -360,7 +360,7 @@
 				)
 			)
 			(pin power_in line
-				(at -20.32 -8.89 0)
+				(at -20.32 -7.62 0)
 				(length 5.08)
 				(name "SHELL_GND"
 					(effects
@@ -378,7 +378,7 @@
 				)
 			)
 			(pin power_in line
-				(at -20.32 -11.43 0)
+				(at -20.32 -10.16 0)
 				(length 5.08)
 				(name "SHELL_GND"
 					(effects

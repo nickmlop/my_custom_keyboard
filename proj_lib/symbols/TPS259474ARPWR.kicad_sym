@@ -2,7 +2,7 @@
 	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
-	(symbol "TPS259474LRPWR"
+	(symbol "TPS259474ARPWR"
 		(pin_names
 			(offset 0.254)
 		)
@@ -21,7 +21,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS259474LRPWR"
+		(property "Value" "TPS259474ARPWR"
 			(at 17.78 6.858 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31,7 +31,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RPW0010A-MFG"
+		(property "Footprint" "proj_lib:TPS259474ARPWR"
 			(at 18.288 13.208 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66,17 +66,7 @@
 				)
 			)
 		)
-		(property "ki_locked" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "TPS259474LRPWR"
+		(property "ki_keywords" "TPS259474ARPWR"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -98,7 +88,7 @@
 				)
 			)
 		)
-		(symbol "TPS259474LRPWR_0_1"
+		(symbol "TPS259474ARPWR_0_1"
 			(rectangle
 				(start 5.08 5.08)
 				(end 33.02 -22.86)
@@ -111,7 +101,7 @@
 				)
 			)
 			(pin input line
-				(at 0 -6.35 0)
+				(at 0 -7.62 0)
 				(length 5.08)
 				(name "EN_UVLO"
 					(effects
@@ -129,7 +119,7 @@
 				)
 			)
 			(pin output line
-				(at 38.1 -13.97 180)
+				(at 38.1 -15.24 180)
 				(length 5.08)
 				(name "PG"
 					(effects
@@ -147,7 +137,7 @@
 				)
 			)
 			(pin input line
-				(at 38.1 -6.35 180)
+				(at 38.1 -7.62 180)
 				(length 5.08)
 				(name "PGTH"
 					(effects
@@ -165,7 +155,7 @@
 				)
 			)
 			(pin power_in line
-				(at 0 1.27 0)
+				(at 0 2.54 0)
 				(length 5.08)
 				(name "IN"
 					(effects
@@ -183,7 +173,7 @@
 				)
 			)
 			(pin power_in line
-				(at 38.1 1.27 180)
+				(at 38.1 2.54 180)
 				(length 5.08)
 				(name "OUT"
 					(effects
@@ -273,9 +263,9 @@
 				)
 			)
 		)
-		(symbol "TPS259474LRPWR_1_1"
+		(symbol "TPS259474ARPWR_1_1"
 			(pin input line
-				(at 0 -13.97 0)
+				(at 0 -15.24 0)
 				(length 5.08)
 				(name "OVLO"
 					(effects
