@@ -33,7 +33,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "USB4105-GF-A-060:GCT_USB4105-GF-A-060"
+		(property "Footprint" "proj_lib:USB4105-GF-A-060"
 			(at 1.016 23.114 0)
 			(show_name no)
 			(do_not_autoplace no)
