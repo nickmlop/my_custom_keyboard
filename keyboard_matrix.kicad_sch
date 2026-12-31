@@ -3736,7 +3736,7 @@
 	)
 	(hierarchical_label "COL10"
 		(shape input)
-		(at 213.36 33.02 90)
+		(at 209.55 33.02 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3769,7 +3769,7 @@
 	)
 	(hierarchical_label "COL2"
 		(shape input)
-		(at 86.36 33.02 90)
+		(at 87.63 33.02 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3791,7 +3791,7 @@
 	)
 	(hierarchical_label "COL1"
 		(shape input)
-		(at 67.31 33.02 90)
+		(at 72.39 33.02 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3802,7 +3802,7 @@
 	)
 	(hierarchical_label "COL3"
 		(shape input)
-		(at 101.6 33.02 90)
+		(at 102.87 33.02 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3824,7 +3824,7 @@
 	)
 	(hierarchical_label "COL5"
 		(shape input)
-		(at 137.16 33.02 90)
+		(at 133.35 33.02 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3857,7 +3857,7 @@
 	)
 	(hierarchical_label "COL8"
 		(shape input)
-		(at 186.69 33.02 90)
+		(at 179.07 33.02 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3879,7 +3879,7 @@
 	)
 	(hierarchical_label "COL11"
 		(shape input)
-		(at 229.87 33.02 90)
+		(at 224.79 33.02 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3890,7 +3890,7 @@
 	)
 	(hierarchical_label "COL6"
 		(shape input)
-		(at 156.21 33.02 90)
+		(at 148.59 33.02 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3901,7 +3901,7 @@
 	)
 	(hierarchical_label "COL9"
 		(shape input)
-		(at 198.12 33.02 90)
+		(at 194.31 33.02 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3934,7 +3934,7 @@
 	)
 	(hierarchical_label "COL7"
 		(shape input)
-		(at 172.72 33.02 90)
+		(at 163.83 33.02 90)
 		(effects
 			(font
 				(size 1.27 1.27)
