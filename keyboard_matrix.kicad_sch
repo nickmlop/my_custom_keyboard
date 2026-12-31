@@ -641,12 +641,6 @@
 		(uuid "2f534106-f9fa-4f6c-a02b-2cd190013c50")
 	)
 	(junction
-		(at 224.79 191.77)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "31ef9ad0-a7d7-4213-9149-650704b9e173")
-	)
-	(junction
 		(at 153.67 163.83)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -873,12 +867,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "624bd7e2-b645-4304-9a46-51fb5270f190")
-	)
-	(junction
-		(at 214.63 224.79)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6580348b-437b-4515-a831-b6c87a31363d")
 	)
 	(junction
 		(at 179.07 171.45)
@@ -3284,16 +3272,6 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 224.79) (xy 229.87 224.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d2eefd0c-f388-42ee-9cd6-3bdc32fde74b")
-	)
-	(wire
-		(pts
 			(xy 179.07 130.81) (xy 179.07 151.13)
 		)
 		(stroke
@@ -3411,16 +3389,6 @@
 			(type default)
 		)
 		(uuid "dc565ce3-93f3-4f42-bdb7-45e6c292faa9")
-	)
-	(wire
-		(pts
-			(xy 224.79 191.77) (xy 224.79 212.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "df834f73-2a13-4b30-9d22-41248eac08ce")
 	)
 	(wire
 		(pts
@@ -6141,110 +6109,6 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 229.87 220.98 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "246032fa-b478-42c6-992f-06ff46633402")
-		(property "Reference" "D111"
-			(at 232.41 219.7099 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D"
-			(at 232.41 222.2499 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 229.87 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 229.87 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 229.87 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 229.87 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 229.87 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "25e28b50-4770-4f1a-96b4-455b005e08d6")
-		)
-		(pin "1"
-			(uuid "122c816d-d030-4dda-b884-ed697036fc04")
-		)
-		(instances
-			(project "my_custom_keyboard"
-				(path "/7f91a798-9d04-4334-8bae-e77adb62c855/bddcd9b3-d206-4c52-b710-19e7d3a62455"
-					(reference "D111")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D")
 		(at 199.39 97.79 90)
 		(unit 1)
 		(body_style 1)
@@ -8251,85 +8115,6 @@
 			(project "my_custom_keyboard"
 				(path "/7f91a798-9d04-4334-8bae-e77adb62c855/bddcd9b3-d206-4c52-b710-19e7d3a62455"
 					(reference "D11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push_45deg")
-		(at 227.33 214.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3773bbc1-f20e-4fa7-be5b-1978c03ad33f")
-		(property "Reference" "SW108"
-			(at 231.902 212.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 232.918 212.852 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 227.33 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 227.33 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 227.33 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "73568eab-ec16-481e-9b41-b097a243fe86")
-		)
-		(pin "2"
-			(uuid "9b0ff732-d396-45ca-b379-7b5a60d07d74")
-		)
-		(instances
-			(project "my_custom_keyboard"
-				(path "/7f91a798-9d04-4334-8bae-e77adb62c855/bddcd9b3-d206-4c52-b710-19e7d3a62455"
-					(reference "SW108")
 					(unit 1)
 				)
 			)
