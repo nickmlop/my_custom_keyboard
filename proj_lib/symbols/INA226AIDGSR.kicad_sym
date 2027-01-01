@@ -32,7 +32,7 @@
 			)
 		)
 		(property "Footprint" "proj_lib:INA226AIDGSR"
-			(at 0 0 0)
+			(at 15.24 12.192 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -44,7 +44,7 @@
 			)
 		)
 		(property "Datasheet" "kicad-embed://INA226AIDGSR.pdf"
-			(at 0 0 0)
+			(at 14.986 9.906 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -90,7 +90,7 @@
 		)
 		(symbol "INA226AIDGSR_0_1"
 			(pin unspecified line
-				(at 0 0 0)
+				(at 0 -10.16 0)
 				(length 7.62)
 				(name "A1"
 					(effects
@@ -108,7 +108,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 0 -2.54 0)
+				(at 0 -7.62 0)
 				(length 7.62)
 				(name "A0"
 					(effects
@@ -126,7 +126,7 @@
 				)
 			)
 			(pin output line
-				(at 0 -5.08 0)
+				(at 30.48 -2.54 180)
 				(length 7.62)
 				(name "ALERT"
 					(effects
@@ -144,7 +144,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 0 -7.62 0)
+				(at 0 -2.54 0)
 				(length 7.62)
 				(name "SDA"
 					(effects
@@ -162,7 +162,7 @@
 				)
 			)
 			(pin input line
-				(at 0 -10.16 0)
+				(at 0 -5.08 0)
 				(length 7.62)
 				(name "SCL"
 					(effects
@@ -180,7 +180,7 @@
 				)
 			)
 			(pin power_in line
-				(at 30.48 -10.16 180)
+				(at 0 0 0)
 				(length 7.62)
 				(name "VS"
 					(effects
@@ -198,7 +198,7 @@
 				)
 			)
 			(pin power_in line
-				(at 30.48 -7.62 180)
+				(at 30.48 -10.16 180)
 				(length 7.62)
 				(name "GND"
 					(effects
@@ -216,7 +216,7 @@
 				)
 			)
 			(pin input line
-				(at 30.48 -5.08 180)
+				(at 30.48 0 180)
 				(length 7.62)
 				(name "VBUS"
 					(effects
@@ -234,7 +234,7 @@
 				)
 			)
 			(pin input line
-				(at 30.48 -2.54 180)
+				(at 30.48 -7.62 180)
 				(length 7.62)
 				(name "VIN-"
 					(effects
@@ -252,7 +252,7 @@
 				)
 			)
 			(pin input line
-				(at 30.48 0 180)
+				(at 30.48 -5.08 180)
 				(length 7.62)
 				(name "VIN+"
 					(effects
