@@ -263,7 +263,12 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "power_pin_not_driven|3124200|1333500|d2ca0e68-f15b-4864-b62b-5d990e0f797b|00000000-0000-0000-0000-000000000000|/7f91a798-9d04-4334-8bae-e77adb62c855|/7f91a798-9d04-4334-8bae-e77adb62c855|",
+        ""
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -549,7 +554,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "${PROJECTNAME}.csv",
+    "bom_export_filename": "..\\..\\..\\Users\\Nicolas\\Downloads\\Keyboard Design Review Package 1\\my_custom_keyboard_BOM.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -676,7 +681,7 @@
           "group_by": false,
           "label": "MANUFACTURER",
           "name": "MANUFACTURER",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -688,7 +693,7 @@
           "group_by": false,
           "label": "DATASHEET_URL",
           "name": "DATASHEET_URL",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,

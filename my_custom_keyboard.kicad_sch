@@ -506431,7 +506431,7 @@
 	)
 	(wire
 		(pts
-			(xy 391.16 129.54) (xy 391.16 128.27)
+			(xy 392.43 129.54) (xy 392.43 128.27)
 		)
 		(stroke
 			(width 0)
@@ -506521,7 +506521,7 @@
 	)
 	(wire
 		(pts
-			(xy 387.35 129.54) (xy 391.16 129.54)
+			(xy 387.35 129.54) (xy 392.43 129.54)
 		)
 		(stroke
 			(width 0)
@@ -509232,7 +509232,7 @@
 	)
 	(symbol
 		(lib_id "proj_lib:5V_LED")
-		(at 391.16 128.27 0)
+		(at 392.43 128.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -509242,7 +509242,7 @@
 		(dnp no)
 		(uuid "0dc287cc-bc51-404c-9513-57ca5d17e801")
 		(property "Reference" "#PWR072"
-			(at 391.16 134.62 0)
+			(at 392.43 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -509253,7 +509253,7 @@
 			)
 		)
 		(property "Value" "5V_LED"
-			(at 391.16 124.714 0)
+			(at 392.43 124.714 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -509263,7 +509263,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 391.16 128.27 0)
+			(at 392.43 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -509274,7 +509274,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 391.16 128.27 0)
+			(at 392.43 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -509285,7 +509285,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 391.16 128.27 0)
+			(at 392.43 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
